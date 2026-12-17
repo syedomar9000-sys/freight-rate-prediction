@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+*.csv
+*.pdf
+*.docx
+*.zip
+data/
+scorer_results/
+score.py
+.env
